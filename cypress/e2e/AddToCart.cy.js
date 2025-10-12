@@ -2,6 +2,7 @@ describe('Harvey Norman - Add to Cart Validation', () => {
   const productUrl = 'https://www.harveynorman.com.au/google-nest-cam-outdoor-or-indoor-battery-1-pack.html';
   const shoppingCartUrl = 'https://www.harveynorman.com.au/checkout/cart/';
 
+  // Verification of cart and cart totals with single quantity added
   it('Adds single product to cart and verifies cart content', () => {
     // Visit the product page
     cy.visit(productUrl);
@@ -40,6 +41,7 @@ describe('Harvey Norman - Add to Cart Validation', () => {
   });
 
 
+  // Verification of cart and cart totals with multiple quantity added
   it('Adds multiple products to cart and verifies cart content', () => {
     // Visit the product page
     cy.visit(productUrl);
